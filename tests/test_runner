@@ -1,0 +1,12 @@
+#!/bin/sh
+# This is a simple test runner script for executing unit and integration tests.
+# It can be expanded to include more complex test scenarios and setups.
+
+# Navigate to the test directory
+cd src/test/java/com/alibaba/lsm
+
+# Run unit tests
+mvn test -Dtest=*.Test
+
+# Run integration tests
+mvn test -Dtest=IntegrationTest
